@@ -1,0 +1,33 @@
+{
+  "validUsers": [
+    {
+      "username": "user@example.com",
+      "password": "pass_word-123",
+      "description": "Valid user"
+    },
+    {
+      "username": "test@test.com",
+      "password": "test_pass-456",
+      "description": "Another valid user"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "username": "user@example.com",
+      "password": "wrongpassword",
+      "description": "Wrong password"
+    }
+  ],
+  "edgeCaseUsers": [
+    {
+      "username": "a@b.c",
+      "password": "a",
+      "description": "Minimum length"
+    },
+    {
+      "username": "verylongemail123456789@test.com",
+      "password": "pass_word-1234567890123",
+      "description": "Maximum length (25 chars)"
+    }
+  ]
+}
